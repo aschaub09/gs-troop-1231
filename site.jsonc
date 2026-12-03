@@ -1,0 +1,167 @@
+// =====================================================================
+//  YOUR SITE SETTINGS: this is the main file you edit.
+//  Lines starting with // are notes and are ignored.
+//  Keep the quotes and commas. When in doubt, copy an existing line.
+//  After you save (commit) on GitHub, the site rebuilds in about a minute.
+// =====================================================================
+{
+  // STEP 1: Pick a starting preset. It fills in group names, age levels,
+  // join steps, FAQ, links, and safety rules. Choices:
+  //   "kids-club"   - any kids club or youth group (default)
+  //   "cub-scouts"  - Cub Scout pack (Scouting America)
+  //   "scouts-bsa"  - Scouts BSA troop (Scouting America)
+  //   "girl-scouts" - Girl Scout troop (Girl Scouts of the USA)
+  //   "sports-club" - any youth sports club (sports not listed below)
+  //   "soccer"      - youth soccer club
+  //   "baseball"    - youth baseball or softball league
+  //   "football"    - youth flag or tackle football club
+  //   "basketball"  - youth basketball club
+  // Anything you set below overrides the preset.
+  "preset": "kids-club",
+
+  "site": {
+    // Your site's address. Leave "" on GitHub Pages: it's filled in automatically,
+    // even with a custom domain (see README "Custom domain").
+    // Only set it when hosting elsewhere, e.g. "https://troop123.org/"
+    "url": "",
+    // Language code for the page (e.g. "en", "es", "fr")
+    "language": "en",
+    // Date style: "us" = Sat, Nov 7, 2026   "intl" = Sat 7 Nov 2026
+    "date_format": "us",
+    // Optional link in the footer to this site's source code. "" hides it.
+    "source_url": "",
+    // Small "Site template by" credit line in the footer. Set to false to hide it.
+    "credit": true
+  },
+
+  "group": {
+    // Full name, as you want it in the page title and header
+    "name": "Maple Street Kids Club",
+    // Unit number if you have one ("1125" for Pack 1125). "" if none.
+    "number": "",
+    // Short motto or tagline
+    "tagline": "Learn by doing. Have fun together.",
+    "city": "Springfield",
+    // State, province, or region
+    "region": "VA",
+    // Year started ("" to hide)
+    "founded": "2026",
+    // One or two sentences for the home page and search results
+    "description": "A free, family-friendly club where kids learn new skills, get outdoors, and help their community.",
+    // Who you serve, e.g. which schools or neighborhoods ("" to hide)
+    "serves": "Families in the Maple Street and Oak Hill neighborhoods."
+  },
+
+  "meetings": {
+    // How often and when
+    "summary": "2nd and 4th Tuesdays, 6:30–7:30 PM",
+    // Where. Keep it general (building name + town) for kids' privacy.
+    "location": "Springfield Community Center, Springfield VA",
+    // Season or months you meet ("" to hide)
+    "season": "September through May"
+  },
+
+  "contact": {
+    // Use a shared group email, not a personal one
+    "email": "hello@example.org",
+    // Optional phone. Think twice before publishing a personal cell number.
+    "phone": "",
+    // Optional social links: { "name": "Facebook", "url": "https://..." }
+    "social": []
+  },
+
+  "cost": {
+    // One line for the home page, e.g. "$60 per year" or "Free"
+    "summary": "Free",
+    // Longer explanation for the Join page and FAQ
+    "details": "The club is free. Some special trips may have a small cost, and help is always available. No child is ever turned away for cost.",
+    // Link to financial aid or scholarships ("" to hide)
+    "aid_url": ""
+  },
+
+  // A short Youth Protection section on the Join page. The Scouts presets turn it on; add
+  // "show": true to use it with any preset, or "show": false to hide it.
+  // The two-adult line is on by default: set "two_adult_rule": false if it isn't true for you.
+  // "links" adds official training or policy pages (your safety.training_url is added for you).
+  "youth_protection": {
+    // "show": true,
+    // "two_adult_rule": true,
+    // "rule_text": "Your own wording for the two-adult rule.",
+    "links": []
+  },
+
+  // Sponsoring or chartering organization ("" to hide)
+  "charter": { "name": "", "url": "" },
+
+  // Council, district, or parent organization ("" to hide)
+  "council": { "name": "", "url": "" },
+
+  // Adult leaders. Only list people who said yes to being on the site.
+  // An entry with "open": true shows a "volunteer with us" card.
+  "leaders": [
+    { "role": "Club Leader", "name": "Jordan Example" },
+    { "role": "Assistant Leaders", "open": true }
+  ],
+
+  // Upcoming events. Use "YYYY-MM-DD" dates; past events hide automatically.
+  // Use "date": "" for "date to be announced".
+  "events": [
+    { "date": "2026-11-07", "title": "Fall Hike", "details": "Meet at the trailhead at 9 AM." },
+    { "date": "2026-12-15", "title": "Holiday Service Project", "details": "Making cards for neighbors." },
+    { "date": "", "title": "Spring Campout", "details": "Date to be announced." }
+  ],
+
+  // Google Calendar (optional). Paste the "embed" URL from Google Calendar settings:
+  // Settings and sharing > Integrate calendar > Embed code (just the https://... part).
+  // The calendar must be public. Leave "" to show only the events list.
+  "calendar": {
+    "embed_url": ""
+    // To list the calendar's events on the site automatically, see "Events from Google Calendar" in the README.
+    // , "show_places": false   // true: also show each event's place from the calendar (leave off if any are home addresses)
+  },
+
+  // Photo rules. The gallery stays empty until you confirm permission.
+  "photos": {
+    // Set to true ONLY when a parent or guardian has given written permission for every
+    // child in every photo you list below. While false, the gallery shows no photos.
+    "permission_confirmed": false,
+    // true: the check fails if a page seems to name a child in full ("Emma Johnson").
+    // Use first names only, or no names. Set to false only if your group needs full names.
+    "first_names_only": true,
+    // Adults who agreed to be named in full on the site, if they are not in "leaders" above.
+    // Leaders are never flagged.
+    "allowed_names": []
+  },
+
+  // Photos. Put files in assets/images/gallery/. Only post kids with written permission.
+  // { "src": "images/gallery/hike.jpg", "alt": "Kids on a forest trail", "caption": "Fall Hike" }
+  "gallery": [],
+
+  // Forms library (permission slips, medical forms, registration). A "Forms" page and menu item
+  // appear only when this list has something in it. Each form is a file you upload to
+  // assets/forms/ ("file") or an https:// link ("url"). "updated" is the date you last checked it
+  // (YYYY-MM-DD). "category" groups the cards, e.g. "Permission", "Medical", "Registration".
+  // Never put a filled-in form here: only blank ones.
+  // { "title": "Trip Permission Slip", "text": "Needed for overnight trips.", "file": "trip-permission.pdf",
+  //   "updated": "2026-09-01", "category": "Permission", "label": "Download PDF" }
+  "forms": [],
+
+  // Extra links for the Resources page (added after the preset's links)
+  // { "title": "Our Sign-up Form", "text": "Register for events.", "url": "https://...", "label": "Sign up" }
+  "links": [],
+
+  // "Your First Visit" cards on the Join page. Leave out to use the defaults (when and where,
+  // what happens, what to wear, who comes). {meetings} and {location} fill in from above.
+  // "first_visit": [ { "title": "What Happens", "text": "We open with the pledge, then..." } ],
+
+  // Extra FAQ entries (added after the preset's FAQ)
+  // { "q": "Question?", "a": "Answer." }
+  "faq_extra": [],
+
+  // Colors (any CSS color). Delete a line to use the preset's color.
+  // The build warns you if text would be hard to read.
+  "theme": {
+    // "primary": "#155e75",
+    // "accent": "#f59e0b"
+  }
+}
